@@ -1,0 +1,14 @@
+- Create vite react
+- Create folder api and venv .venv
+- In api, pip install flask python-dotenv    (dotenv : store config)
+- create Flask server api.py
+- Flask port 5000, Vite port 5173 for sever. Configure Vite development server to forward all API requests to port 5000 in vite.config.js.
+- Add api in scripts in package.json to change to api folder and flask run => command works even when virtual environment not activated
+
+
+-fetch data to api/detect with method post, update the output.png 
+-FormData object — this is a browser-native way to send files or form data via HTTP.
+-fetch a data to flask works, but embed a media file <img src=...> is blocked by CORS =>enable CORS
+-after processing image, return the url (remove the cache). When react acces to the url : /api/output.jpg return image
+
+- to run : npm run dev + npm run api

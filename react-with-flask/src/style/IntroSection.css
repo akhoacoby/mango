@@ -1,0 +1,16 @@
+.intro-section {
+    background-image: url('../public/background.jpeg'); /* Put your image in public folder */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;/* Full screen */
+    width: 100%;
+    position: relative;
+  }
+  
+.intro-section h1 {
+    font-size: 50px;
+}
+
+.intro-section p {
+    font-size: 30px;
+}
