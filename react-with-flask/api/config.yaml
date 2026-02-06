@@ -1,0 +1,9 @@
+path: C:\Users\Admin\Downloads\Mango.v3i.yolov8 #dataset root dir
+train: images\train #relative to path
+val: images\val 
+
+#Classes
+names:
+  0: edible
+  1: green
+  2: inedible

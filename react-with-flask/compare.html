@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/result.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand">Mango Predict 🍋</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Compare</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+            </div>
+        </div>
+    </nav>
+
+    <h1>Model Comparison: YOLOv11 vs Our Model</h1>
+
+    <div class="comparison-container">
+        <div class="model-box">
+        <h2>YOLOv11</h2>
+        <!-- <img src="yolov8_output.jpg" alt="YOLOv8 Result"> -->
+        <ul>
+            <li>Fast real-time object detection (~1s)</li>
+            <li>This model is a pretrained model, mostly used in object detection</li>
+            <li>We train using only hundreds of images</li>
+        </ul>
+        </div>
+
+        <div class="model-box">
+        <h2>Our Model</h2>
+        <!-- <img src="classifier_output.jpg" alt="Classifier Result"> -->
+        <ul>
+            <li>Longer time needed for prediction (~3s)</li>
+            <li>A custom trained model, using CNN </li>
+            <li>The frame of image we take from an available dataset, then extracting image's features (OpenCV) in order to make prediction</li>
+            <li>The model is trained with around ten thoundsands images</li>
+            
+        </ul>
+        </div>
+    </div>
+    <h2>Some examples</h2>
+    <div class="image_container">
+        <img src="images/exY1.jpg" alt="img1" class="image">
+        <img src="images/exM1.jpg" alt="img2" class="image">
+    </div>
+    <p>A clean delectable fruit where the models give pretty close prediction</p>
+    <div class="image_container">
+        <img src="/images/exY2.jpg" alt="" class="image">
+        <img src="/images/exM2.jpg" alt="" class="image">
+    </div>
+    <p>Same for the unripe object</p>
+    <div class="image_container">
+        <img src="/images/exY3.jpg" alt="" class="image">
+        <img src="/images/exM3.jpg" alt="" class="image">
+    </div>
+    <p>However, for multi-object detection, our model gives better result than YOLO</p>
+    <div class="image_container">
+        <img src="/images/exY4.jpg" alt="" class="image">
+        <img src="/images/exM4.jpg" alt="" class="image">
+    </div>
+    <p>On the contrary, we are having bottleneck problems with the heavey-damaged objects</p>
+    <div class="image_container">
+        <img src="/images/exY5.jpg" alt="" class="image">
+        <img src="/images/exM5.jpg" alt="" class="image">
+    </div>
+    <p>Same as this example</p>
+    <div class="image_container">
+        <img src="/images/resultY.png" alt="" class="image_graph">
+    </div>
+    <p>The YOLO model performance's report</p>
+    <div class="image_container">
+        <img src="/images/resultM.jpg" alt="" class="image_graph">
+    </div>
+    <p>And our model's results</p>
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
